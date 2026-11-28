@@ -3,6 +3,9 @@
 Backend engineer in Bengaluru. I work on data, platform and infra at [FamApp](https://famapp.in).
 
 **Side projects**
+- [lekha](https://github.com/bettersandeep/lekha) - SQL engine in Rust that gives the same answers as SQLite, written by AI agents ([try it](https://bettersandeep.github.io/lekha/))
+- [yantra](https://github.com/bettersandeep/yantra) - a factory that turns a spec and a test suite into reviewed pull requests
+- [grimoire](https://github.com/bettersandeep/grimoire) - Hermes Agent plugin to ask your data files anything, every number checked
 - [pragmatic](https://github.com/bettersandeep/pragmatic) - self-hostable diagram workspace with an MCP server for Claude
 - [lumo](https://github.com/bettersandeep/lumo) - control WiZ smart bulbs from the macOS menu bar
 - [scotta](https://github.com/bettersandeep/scotta) - battery charge limiter for Apple Silicon Macs
